@@ -18,7 +18,9 @@ A Next.js plugin that automatically extracts page metadata to a JSON file for si
     "pathname": "/home",
     "metadata": {
       "title": "Home Page",
-      "description": "Home Page Description"
+      "description": "Home Page Description",
+      "keywords": [],
+      "category": "Home"
     }
   },
   {
@@ -26,7 +28,8 @@ A Next.js plugin that automatically extracts page metadata to a JSON file for si
     "metadata": {
       "title": "About Page",
       "description": "About Page Description",
-      "keywords": ["about", "page", "description"]
+      "keywords": ["about", "page", "description"],
+      "category": "About"
     }
   }
 ]
@@ -119,10 +122,10 @@ The MetadataCollectorPlugin accepts the following configuration options:
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `outputPath` | Set output path for the metadata file, must end with `.json` | `public/metadata.json` |
-| `dir` | Set directory to search for page files | `app` |
-| `files` | Set files to collect from metadata, supports glob patterns | `["**/page.tsx", "**/page.ts", "**/page.jsx", "**/page.js"]` |
-| `keys` | Set keys to collect from metadata | `['title', 'description', 'keywords', 'category']` |
+| `outputPath` | Set output path for the metadata file, must end with `.json` | `undefined` |
+| `dir` | Set directory to search for page files | `undefined` |
+| `files` | Set files to collect from metadata, supports glob patterns | `undefined` |
+| `keys` | Set keys to collect from metadata | `undefined` |
 | `dev` | Enable development mode with debouncing | `false` |
 | `debounceTime` | Debounce time in milliseconds for dev mode updates | `1000` |
 
